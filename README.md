@@ -13,6 +13,8 @@
 
 ---
 
+**View Certificate:** [The Bits and Bytes of Computer Networking – Google | Certificate](https://www.coursera.org/account/accomplishments/verify/3YFPNDKRUAO7?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course)
+
 ![The Bits and Bytes of Computer Networking — Google Certificate](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~3YFPNDKRUAO7/CERTIFICATE_LANDING_PAGE~3YFPNDKRUAO7.jpeg)
 
 ---
